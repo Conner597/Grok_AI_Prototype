@@ -1,0 +1,19 @@
+{
+  "name": "grok-prototype",
+  "version": "0.0.1",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "typecheck": "turbo typecheck"
+  },
+  "devDependencies": {
+    "@workspace/typescript-config": "workspace:*",
+    "turbo": "^2.8.17",
+    "typescript": "5.9.3"
+  }
+}
